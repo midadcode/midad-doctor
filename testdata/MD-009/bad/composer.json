@@ -1,0 +1,8 @@
+{
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0",
+        "vendor/some-package": "dev-laravel-12"
+    },
+    "minimum-stability": "dev"
+}
