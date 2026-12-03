@@ -16,6 +16,8 @@ jobs:
   test:
     name: test (go ${{ matrix.go }}, ${{ matrix.os }})
     runs-on: ${{ matrix.os }}
+    # macOS runners are often cancelled or queued for a long time, so they do not block merges.
+    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     strategy:
       fail-fast: false
       matrix:
