@@ -1,0 +1,5 @@
+services:
+  app:
+    image: shop/app:1.0
+    environment:
+      APP_DEBUG: "true"
